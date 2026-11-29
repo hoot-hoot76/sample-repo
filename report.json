@@ -1,0 +1,19 @@
+
+[
+  {
+    "region": "East",
+    "revenue": 1345
+  },
+  {
+    "region": "West",
+    "revenue": 1203
+  },
+  {
+    "region": "South",
+    "revenue": 932
+  },
+  {
+    "region": "North",
+    "revenue": 566
+  }
+]
